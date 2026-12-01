@@ -71,14 +71,21 @@ def run(log=print):
     state = load(STATE, {})
     reel_of = {s.get("media_id"): k[:2] for k, s in load(POSTED, {}).items() if s.get("media_id")}
     now = dt.datetime.now(dt.timezone.utc)
-    media = ig_api.call("GET", f"{uid}/media", tok, params={"fields": "id,timestamp", "limit": 25}).get("data", [])
+    media = ig_api.call("GET", f"{uid}/media", tok,
+                        params={"fields": "id,timestamp,comments_count,permalink", "limit": 25}).get("data", [])
     changed = False
+    hidden = []
     for m in media:
         try:
             comments = ig_api.call("GET", f"{m['id']}/comments", tok,
-                                   params={"fields": "id,text,username,timestamp", "limit": 50}).get("data", [])
+                                   params={"fields": "id,text,username,timestamp,replies{id}", "limit": 50}).get("data", [])
         except Exception as ex:
             log(f"autoreply: comments {m['id']} failed {str(ex)[:120]}"); continue
+        seen = len(comments) + sum(len((c.get("replies") or {}).get("data", [])) for c in comments)
+        age_d = (now - dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))).days
+        if age_d <= 7 and (m.get("comments_count") or 0) > seen:
+            hidden.append(f"- {m['comments_count'] - seen} comment(s) Instagram hides from apps on {m.get('permalink')} "
+                          f"(posted {m['timestamp'][:10]}): open it and reply + DM by hand")
         for c in comments:
             cid = c["id"]
             if cid in state or (c.get("username") or "").lower() == ME:
@@ -105,6 +112,10 @@ def run(log=print):
                 rec["reply"] = "error: " + str(ex)[:200]
             state[cid] = rec; changed = True
             log(f"autoreply {rid} @{rec['user']} '{rec['text'][:40]}' dm={rec['dm'][:40]} reply={rec['reply'][:40]}")
+    hp = os.path.join(ROOT, "ready", "HIDDEN_COMMENTS.md")
+    body = "# Comments the API can't see (answer by hand)\n\n" + ("\n".join(hidden) if hidden else "None right now.") + "\n"
+    if not os.path.exists(hp) or open(hp, encoding="utf-8").read() != body:
+        open(hp, "w", encoding="utf-8").write(body)
     if changed:
         tmp = STATE + ".tmp"; json.dump(state, open(tmp, "w", encoding="utf-8"), indent=1, ensure_ascii=False); os.replace(tmp, STATE)
 
