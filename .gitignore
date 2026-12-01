@@ -12,4 +12,5 @@ ready/*.csv
 tools/*
 !tools/ig_api.py
 !tools/ig_scheduler.py
+!tools/ig_autoreply.py
 __pycache__/

@@ -128,6 +128,11 @@ def main():
         replan(sched, state)
         post_due(sched, state)
         pull_insights(state)
+        try:
+            import ig_autoreply
+            ig_autoreply.run(log=log)
+        except Exception as ex:
+            log(f"autoreply failed: {str(ex)[:300]}")
     finally:
         save(STATE, state); report(state)
 

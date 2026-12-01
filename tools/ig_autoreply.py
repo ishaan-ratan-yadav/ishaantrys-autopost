@@ -1,0 +1,113 @@
+"""ig_autoreply.py - our own comment-to-DM (replaces LinkPlease, owner 2 Dec).
+
+Every scheduler run: read new comments on recent posts/reels; when a comment has a reel keyword:
+  1. reply publicly, human-like, tagging the person
+  2. send a private reply DM (Instagram "private replies", allowed within 7 days) with THAT reel's freebie
+One keyword = one resource (owner rule). State in ready/replied.json so nobody is answered twice.
+Note: Instagram hides some comments from all apps (private/new accounts, filtered); those can't be answered.
+"""
+import datetime as dt, json, os, random, re
+import ig_api
+
+ROOT = ig_api.ROOT
+STATE = os.path.join(ROOT, "ready", "replied.json")
+POSTED = os.path.join(ROOT, "ready", "posted.json")
+MAX_AGE_H = 72
+ME = "ishaantrys"
+FOLLOW = "Every reel I post comes with a free resource like this. Follow @ishaantrys so you don't miss the next one 🤝"
+HI = "Hey, Ishaan here 👋 Thank you for commenting, it genuinely means a lot."
+
+RES = {
+    "R1": dict(keys=["professional portfolio", "professional"],
+               url="https://docs.google.com/document/d/1i3bQ1NZmShImuIm0x3AImWXTabGd15SJwZfw9zki3Ug/view",
+               body="I know how it feels when a client asks for \"just a free sample\" and then disappears. I've been there too.\n\n"
+                    "Here's my Professional Portfolio Guide, exactly how to build a portfolio that makes clients say yes without you working for free:"),
+    "R2": dict(keys=["portfolio website", "website"],
+               url="https://docs.google.com/document/d/1PrrZsIhBuQfuE3m33rAThKI16eT9n5Eg8Bfw5KQCa7I/view",
+               body="Clients decide in seconds, and a Google Drive link quietly tells them you're not serious, even when your work is great.\n\n"
+                    "Here are the free websites where you can show your work like a real professional:"),
+    "R3": dict(keys=["invoice", "invoices"],
+               url="https://docs.google.com/document/d/1b_Akvk9G5iaT3XO-gvAZKNF_XkjQYUMzIQCDAsedvHY/view",
+               body="Nothing says \"I'm a real professional\" like a clean invoice with your logo, and clients pay faster when everything is clear.\n\n"
+                    "Here's the free invoice website I use, plus the checklist every invoice needs:"),
+    "R4": dict(keys=["instagram proposal", "proposal"],
+               url="https://docs.google.com/document/d/1aw4I6d0SMUWHzPYKbS3bpE8bPN_Bm8Xi2gbwJOaotes/view",
+               body="I know how it feels to send DM after DM and hear nothing back. Most of the time it's not you, it's the message.\n\n"
+                    "Here's the exact proposal framework I use, with a real example you can copy:"),
+    "R5": dict(keys=["sales call", "sales"],
+               url="https://docs.google.com/document/d/1Kjt86guqnmNEXs6ljTemesF2b9hqvcnMGzy-hszFuDE/view",
+               body="Getting on a call with a great client and not knowing what to say next is the worst feeling. Good sales isn't talking more, it's asking the right questions.\n\n"
+                    "Here's my exact list of sales call questions, step by step:"),
+}
+PUBLIC = [
+    "Hey @{u}, just sent it to your DMs 📩 check your message requests if you don't see it!",
+    "@{u} done! Sent it to your inbox, hope it helps 🙌",
+    "Sent 📩 @{u}, check your DMs (or message requests)",
+    "@{u} it's in your DMs now, let me know what you think 🙏",
+]
+
+
+def load(p, d):
+    return json.load(open(p, encoding="utf-8-sig")) if os.path.exists(p) else d
+
+
+def pick_resource(text, reel):
+    t = " " + re.sub(r"[^a-z ]", " ", text.lower()) + " "
+    hits = sorted(((len(k), rid) for rid, r in RES.items() for k in r["keys"] if f" {k} " in t), reverse=True)
+    if hits:
+        return hits[0][1]
+    if " portfolio " in t:  # bare "portfolio": follow the reel it was left on
+        return reel if reel in ("R1", "R2") else "R1"
+    return None
+
+
+def dm_text(rid):
+    r = RES[rid]
+    return f"{HI}\n\n{r['body']}\n{r['url']}\n\n{FOLLOW}"
+
+
+def run(log=print):
+    e = ig_api.env(); tok = e["IG_TOKEN"]; uid = e.get("IG_USER_ID")
+    state = load(STATE, {})
+    reel_of = {s.get("media_id"): k[:2] for k, s in load(POSTED, {}).items() if s.get("media_id")}
+    now = dt.datetime.now(dt.timezone.utc)
+    media = ig_api.call("GET", f"{uid}/media", tok, params={"fields": "id,timestamp", "limit": 25}).get("data", [])
+    changed = False
+    for m in media:
+        try:
+            comments = ig_api.call("GET", f"{m['id']}/comments", tok,
+                                   params={"fields": "id,text,username,timestamp", "limit": 50}).get("data", [])
+        except Exception as ex:
+            log(f"autoreply: comments {m['id']} failed {str(ex)[:120]}"); continue
+        for c in comments:
+            cid = c["id"]
+            if cid in state or (c.get("username") or "").lower() == ME:
+                continue
+            age_h = (now - dt.datetime.fromisoformat(c["timestamp"].replace("+0000", "+00:00"))).total_seconds() / 3600
+            if age_h > MAX_AGE_H:
+                continue
+            rid = pick_resource(c.get("text", ""), reel_of.get(m["id"]))
+            if not rid:
+                continue
+            rec = {"media": m["id"], "user": c.get("username"), "text": c.get("text", "")[:100], "res": rid,
+                   "at": now.isoformat(timespec="minutes")}
+            try:
+                ig_api.call("POST", f"{uid}/messages", tok,
+                            json={"recipient": {"comment_id": cid}, "message": {"text": dm_text(rid)}})
+                rec["dm"] = "sent"
+            except Exception as ex:
+                rec["dm"] = "error: " + str(ex)[:200]
+            try:
+                ig_api.call("POST", f"{cid}/replies", tok,
+                            params={"message": random.choice(PUBLIC).format(u=c.get("username") or "")})
+                rec["reply"] = "sent"
+            except Exception as ex:
+                rec["reply"] = "error: " + str(ex)[:200]
+            state[cid] = rec; changed = True
+            log(f"autoreply {rid} @{rec['user']} '{rec['text'][:40]}' dm={rec['dm'][:40]} reply={rec['reply'][:40]}")
+    if changed:
+        tmp = STATE + ".tmp"; json.dump(state, open(tmp, "w", encoding="utf-8"), indent=1, ensure_ascii=False); os.replace(tmp, STATE)
+
+
+if __name__ == "__main__":
+    run()

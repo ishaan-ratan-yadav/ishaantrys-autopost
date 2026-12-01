@@ -47,7 +47,7 @@ jobs:
             git pull -q --rebase || true
             python tools/ig_scheduler.py || echo "scheduler error"
             rm -f ready/*.mp4
-            for f in ready/posted.json ready/REPORT.md ready/schedule.json logs; do [ -e "$f" ] && git add "$f"; done
+            for f in ready/posted.json ready/REPORT.md ready/schedule.json ready/replied.json logs; do [ -e "$f" ] && git add "$f"; done
             git diff --cached --quiet || (git commit -q -m "scheduler: state update" && (git push -q || (git pull -q --rebase && git push -q)))
             sleep 300
           done
