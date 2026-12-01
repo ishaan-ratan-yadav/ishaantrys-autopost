@@ -1,0 +1,15 @@
+﻿# Whitelist: only the scheduler code + schedule/state go to GitHub. Videos go up as release assets.
+/*
+!/.gitignore
+!/.github/
+!/tools/
+!/ready/
+!/logs/
+
+.env
+ready/*.mp4
+ready/*.csv
+tools/*
+!tools/ig_api.py
+!tools/ig_scheduler.py
+__pycache__/

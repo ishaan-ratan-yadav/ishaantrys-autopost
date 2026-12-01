@@ -1,0 +1,15 @@
+2026-11-30 16:11 replanned 15 pending posts +1 day(s); next 2026-12-01T13:00
+2026-12-01 17:42 replanned 15 pending posts +1 day(s); next 2026-12-02T13:00
+2026-12-01 21:02 posting R1A R1A_free-sample_scenario.mp4
+2026-12-01 21:03 ERROR R1A: tunnel did not start
+", line 69, in post_due
+    res = ig_api.post_trial(video, item["caption"],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_api.py", line 155, in post_trial
+    with PublicFile(video) as url:
+         ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_api.py", line 126, in __enter__
+    self.__exit__(None, None, None); raise RuntimeError("tunnel did not start")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: tunnel did not start
+

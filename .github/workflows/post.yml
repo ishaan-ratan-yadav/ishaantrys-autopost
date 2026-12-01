@@ -1,0 +1,59 @@
+name: trial-reels
+# Cloud poster. GitHub's cron is unreliable, so each run loops for ~5.5 h (scheduler every 5 min),
+# then starts the next run itself. Cron is only a backup to restart the chain if it ever breaks.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "Only test the Instagram connection (no posting)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: trial-reels
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TZ: Asia/Kolkata
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: write .env from secret
+        run: printf 'IG_USER_ID=17841463966952045\nIG_TOKEN=%s\n' "${{ secrets.IG_TOKEN }}" > .env
+      - name: connection check + tunnel test
+        if: ${{ inputs.check }}
+        run: |
+          python tools/ig_api.py check
+          gh release download reels -p "R1A_*.mp4" -D ready --clobber
+          python tools/ig_api.py dryrun ready/R1A_free-sample_scenario.mp4
+      - name: poster loop (~5.5 h)
+        if: ${{ !inputs.check }}
+        run: |
+          git config user.name "trial-reels-bot"
+          git config user.email "actions@users.noreply.github.com"
+          end=$(( $(date +%s) + 19800 ))
+          while [ $(date +%s) -lt $end ]; do
+            git pull -q --rebase || true
+            python tools/ig_scheduler.py || echo "scheduler error"
+            rm -f ready/*.mp4
+            for f in ready/posted.json ready/REPORT.md ready/schedule.json logs; do [ -e "$f" ] && git add "$f"; done
+            git diff --cached --quiet || (git commit -q -m "scheduler: state update" && (git push -q || (git pull -q --rebase && git push -q)))
+            sleep 300
+          done
+      - name: start next run
+        if: ${{ !inputs.check && !cancelled() }}
+        run: gh workflow run post.yml --repo "$GITHUB_REPOSITORY" --ref main
+      - name: cleanup
+        if: always()
+        run: rm -f .env
