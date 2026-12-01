@@ -1,9 +1,9 @@
 # Trial Reels report (auto-generated)
-Updated 01 Dec 2026 21:03
+Updated 01 Dec 2026 21:08
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R1A |  | error |  |  |  |  |  |  | |  |
+| R1A | scenario | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgaUHDuANiZ/ |
 
 *follows per reel aren't in the API: read them in the app (Insights on each trial).
 
