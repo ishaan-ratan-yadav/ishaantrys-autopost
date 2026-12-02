@@ -26,9 +26,17 @@
   "insights": {}
  },
  "R3C": {
-  "status": "error",
+  "status": "posted",
   "at": "2026-12-02T16:00",
-  "error": "tunnel did not start",
-  "tries": 1
+  "posted_at": "2026-12-02T16:11",
+  "lever": "contrarian",
+  "file": "R3C_invoice_contrarian.mp4",
+  "media_id": "18661176472007060",
+  "container_id": "17986300608132232",
+  "id": "18661176472007060",
+  "media_product_type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DgcXSHQpcDt/",
+  "timestamp": "2026-12-02T10:41:55+0000",
+  "insights": {}
  }
 }

@@ -29,3 +29,6 @@ st_trial(video, item["caption"],
                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 RuntimeError: tunnel did not start
 
+2026-12-02 16:11 posting R3C R3C_invoice_contrarian.mp4
+2026-12-02 16:11 public url ready, creating container for R3C_invoice_contrarian.mp4
+2026-12-02 16:12 posted R3C -> https://www.instagram.com/reel/DgcXSHQpcDt/
