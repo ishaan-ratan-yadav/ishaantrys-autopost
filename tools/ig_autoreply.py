@@ -67,6 +67,8 @@ def dm_text(rid):
 
 
 def run(log=print):
+    if os.path.exists(os.path.join(ROOT, "ready", "AUTOREPLY_OFF")):
+        return  # paused while LinkPlease per-post automations are being tested (2 Dec)
     e = ig_api.env(); tok = e["IG_TOKEN"]; uid = e.get("IG_USER_ID")
     state = load(STATE, {})
     reel_of = {s.get("media_id"): k[:2] for k, s in load(POSTED, {}).items() if s.get("media_id")}
