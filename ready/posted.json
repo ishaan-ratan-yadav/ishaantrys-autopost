@@ -9,7 +9,20 @@
   "container_id": "17986217025132232",
   "media_product_type": "REELS",
   "permalink": "https://www.instagram.com/reel/DgaUHDuANiZ/",
-  "insights": {}
+  "insights": {
+   "24": {
+    "views": null,
+    "reach": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null,
+    "ig_reels_video_view_total_time": null,
+    "reels_skip_rate": null
+   }
+  }
  },
  "R2B": {
   "status": "posted",
