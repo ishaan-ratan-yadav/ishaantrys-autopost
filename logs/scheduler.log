@@ -17,3 +17,15 @@ RuntimeError: tunnel did not start
 2026-12-02 13:05 posting R2B R2B_drive-portfolio_question.mp4
 2026-12-02 13:05 public url ready, creating container for R2B_drive-portfolio_question.mp4
 2026-12-02 13:06 posted R2B -> https://www.instagram.com/reel/DgcB_2KKvIQ/
+2026-12-02 16:02 posting R3C R3C_invoice_contrarian.mp4
+2026-12-02 16:05 ERROR R3C: tunnel did not start
+st_trial(video, item["caption"],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_api.py", line 167, in post_trial
+    pf = PublicFile(video); url = pf.__enter__(); break
+                                  ^^^^^^^^^^^^^^
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_api.py", line 126, in __enter__
+    self.__exit__(None, None, None); raise RuntimeError("tunnel did not start")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: tunnel did not start
+
