@@ -32,3 +32,4 @@ RuntimeError: tunnel did not start
 2026-12-02 16:11 posting R3C R3C_invoice_contrarian.mp4
 2026-12-02 16:11 public url ready, creating container for R3C_invoice_contrarian.mp4
 2026-12-02 16:12 posted R3C -> https://www.instagram.com/reel/DgcXSHQpcDt/
+2026-12-02 17:55 autoreply: comments 17946738584847256 failed GET 17946738584847256/comments -> 500: {"code": 1, "message": "An unknown error occurred", "error_subcode": 99}
