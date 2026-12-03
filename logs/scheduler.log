@@ -79,3 +79,14 @@ Traceback (most recent call last):
 RuntimeError: container 17986424403132232 ended as ERROR
 
 2026-12-03 16:16 insights R3C @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-03 16:21 posting R2C R2C_drive-portfolio_contrarian.mp4
+2026-12-03 16:22 public url ready, creating container for R2C_drive-portfolio_contrarian.mp4
+2026-12-03 16:22 ERROR R2C: container 17986424760132232 ended as ERROR
+Traceback (most recent call last):
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_scheduler.py", line 71, in post_due
+    res = ig_api.post_trial(video, item["caption"],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_api.py", line 185, in post_trial
+    raise RuntimeError(f"container {cid} ended as {status}")
+RuntimeError: container 17986424760132232 ended as ERROR
+
