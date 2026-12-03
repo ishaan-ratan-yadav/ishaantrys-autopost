@@ -106,5 +106,11 @@
   "permalink": "https://www.instagram.com/reel/DgemlUhIk8j/",
   "timestamp": "2026-12-03T07:34:13+0000",
   "insights": {}
+ },
+ "R2C": {
+  "status": "error",
+  "at": "2026-12-03T16:00",
+  "error": "tunnel did not start",
+  "tries": 1
  }
 }
