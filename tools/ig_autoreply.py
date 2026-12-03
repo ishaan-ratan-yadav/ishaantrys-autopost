@@ -18,23 +18,23 @@ FOLLOW = "Every reel I post comes with a free resource like this. Follow @ishaan
 HI = "Hey, Ishaan here 👋 Thank you for commenting, it genuinely means a lot."
 
 RES = {
-    "R1": dict(keys=["professional portfolio", "professional"],
+    "R1": dict(keys=["professional portfolio", "professional", "potfolio", "portfollio", "profesional"],
                url="https://docs.google.com/document/d/1WUXOhPH8p842hk79IbWzh-cdhSJxcZvrsI0PsA3reRs/view",
                body="I know how it feels when a client asks for \"just a free sample\" and then disappears. I've been there too.\n\n"
                     "Here's my Professional Portfolio Guide: the free sites to build it on (Behance, Canva, Contra and more) and exactly how to build a portfolio that makes clients say yes without you working for free:"),
-    "R2": dict(keys=["portfolio website", "website"],
+    "R2": dict(keys=["portfolio website", "website", "websites", "web site"],
                url="https://docs.google.com/document/d/1RsULL98-vFJBp7SFkqBqnRCRiQmZ_6rqsoKX0iZ652w/view",
                body="Clients decide in seconds, and a Google Drive link quietly tells them you're not serious, even when your work is great.\n\n"
                     "Here are the free websites where you can show your work like a real professional:"),
-    "R3": dict(keys=["invoice", "invoices"],
+    "R3": dict(keys=["invoice", "invoices", "invoce", "invoise"],
                url="https://docs.google.com/document/d/1aJ5yPkjfyevyIcnGD4y5KI2MSK4_qM7ZfwBOqCZXi3I/view",
                body="Nothing says \"I'm a real professional\" like a clean invoice with your logo, and clients pay faster when everything is clear.\n\n"
                     "Here's the free invoice website I use, plus the checklist every invoice needs:"),
-    "R4": dict(keys=["instagram proposal", "proposal"],
+    "R4": dict(keys=["instagram proposal", "proposal", "proposel", "purposal"],
                url="https://docs.google.com/document/d/17u5mg0_Q2ofaplcWiKPe04tuA9iHPK1dyxLKSNHnc1Q/view",
                body="I know how it feels to send DM after DM and hear nothing back. Most of the time it's not you, it's the message.\n\n"
                     "Here's the exact proposal framework I use, with a real example you can copy:"),
-    "R5": dict(keys=["sales call", "sales"],
+    "R5": dict(keys=["sales call", "sales", "sale"],
                url="https://docs.google.com/document/d/1kKEdE2AhwzS072GbRYSrSkr3eEgdK9df3jZOByL2hcM/view",
                body="Getting on a call with a great client and not knowing what to say next is the worst feeling. Good sales isn't talking more, it's asking the right questions.\n\n"
                     "Here's my exact list of sales call questions, step by step:"),
@@ -56,7 +56,7 @@ def pick_resource(text, reel):
     hits = sorted(((len(k), rid) for rid, r in RES.items() for k in r["keys"] if f" {k} " in t), reverse=True)
     if hits:
         return hits[0][1]
-    if " portfolio " in t:  # bare "portfolio": follow the reel it was left on
+    if " portfolio " in t or " potfolio " in t:  # bare "portfolio": follow the reel it was left on
         return reel if reel in ("R1", "R2") else "R1"
     return None
 
