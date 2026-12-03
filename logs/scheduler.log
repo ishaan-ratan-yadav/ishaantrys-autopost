@@ -95,3 +95,7 @@ RuntimeError: container 17986424760132232 ended as ERROR
 2026-12-03 18:35 posted R3A -> https://www.instagram.com/reel/DgfMfRSS5zt/
 2026-12-03 18:35 insights R4A @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
 2026-12-03 21:06 insights R1A @48h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-03 21:31 posting R4B R4B_ig-proposal_question.mp4
+2026-12-03 21:31 public url ready, creating container for R4B_ig-proposal_question.mp4
+2026-12-03 21:32 posted R4B -> https://www.instagram.com/reel/DgfgwF9SvTK/
+2026-12-03 21:32 insights R5B @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
