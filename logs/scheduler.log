@@ -56,3 +56,14 @@ st_trial(video, item["caption"],
                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 RuntimeError: tunnel did not start
 
+2026-12-03 16:09 posting R2C R2C_drive-portfolio_contrarian.mp4
+2026-12-03 16:09 public url ready, creating container for R2C_drive-portfolio_contrarian.mp4
+2026-12-03 16:09 ERROR R2C: container 17986423983132232 ended as ERROR
+Traceback (most recent call last):
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_scheduler.py", line 71, in post_due
+    res = ig_api.post_trial(video, item["caption"],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_api.py", line 185, in post_trial
+    raise RuntimeError(f"container {cid} ended as {status}")
+RuntimeError: container 17986423983132232 ended as ERROR
+

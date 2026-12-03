@@ -110,7 +110,7 @@
  "R2C": {
   "status": "error",
   "at": "2026-12-03T16:00",
-  "error": "tunnel did not start",
-  "tries": 1
+  "error": "container 17986423983132232 ended as ERROR",
+  "tries": 2
  }
 }
