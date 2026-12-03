@@ -63,7 +63,20 @@
   "media_product_type": "REELS",
   "permalink": "https://www.instagram.com/reel/DgcXSHQpcDt/",
   "timestamp": "2026-12-02T10:41:55+0000",
-  "insights": {}
+  "insights": {
+   "24": {
+    "views": null,
+    "reach": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null,
+    "ig_reels_video_view_total_time": null,
+    "reels_skip_rate": null
+   }
+  }
  },
  "R4A": {
   "status": "posted",
@@ -110,7 +123,7 @@
  "R2C": {
   "status": "error",
   "at": "2026-12-03T16:00",
-  "error": "container 17986423983132232 ended as ERROR",
-  "tries": 2
+  "error": "container 17986424403132232 ended as ERROR",
+  "tries": 3
  }
 }
