@@ -90,3 +90,7 @@ Traceback (most recent call last):
     raise RuntimeError(f"container {cid} ended as {status}")
 RuntimeError: container 17986424760132232 ended as ERROR
 
+2026-12-03 18:33 posting R3A R3A_invoice_scenario.mp4
+2026-12-03 18:34 public url ready, creating container for R3A_invoice_scenario.mp4
+2026-12-03 18:35 posted R3A -> https://www.instagram.com/reel/DgfMfRSS5zt/
+2026-12-03 18:35 insights R4A @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}

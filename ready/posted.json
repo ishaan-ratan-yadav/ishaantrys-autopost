@@ -90,7 +90,20 @@
   "media_product_type": "REELS",
   "permalink": "https://www.instagram.com/reel/Dgcn3kLhAZD/",
   "timestamp": "2026-12-02T13:06:55+0000",
-  "insights": {}
+  "insights": {
+   "24": {
+    "views": null,
+    "reach": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null,
+    "ig_reels_video_view_total_time": null,
+    "reels_skip_rate": null
+   }
+  }
  },
  "R5B": {
   "status": "posted",
@@ -125,5 +138,19 @@
   "at": "2026-12-03T16:00",
   "error": "container 17986424760132232 ended as ERROR",
   "tries": 4
+ },
+ "R3A": {
+  "status": "posted",
+  "at": "2026-12-03T18:30",
+  "posted_at": "2026-12-03T18:33",
+  "lever": "scenario",
+  "file": "R3A_invoice_scenario.mp4",
+  "media_id": "18665046031052317",
+  "container_id": "17986439328132232",
+  "id": "18665046031052317",
+  "media_product_type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DgfMfRSS5zt/",
+  "timestamp": "2026-12-03T13:05:24+0000",
+  "insights": {}
  }
 }
