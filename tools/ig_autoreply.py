@@ -38,6 +38,14 @@ RES = {
                url="https://docs.google.com/document/d/1kKEdE2AhwzS072GbRYSrSkr3eEgdK9df3jZOByL2hcM/view",
                body="Getting on a call with a great client and not knowing what to say next is the worst feeling. Good sales isn't talking more, it's asking the right questions.\n\n"
                     "Here's my exact list of sales call questions, step by step:"),
+    "F1": dict(keys=["fiverr", "fiver", "fivver", "fivrr", "fiverr guide"],
+               url="https://docs.google.com/document/d/14DlQrXD4e2yaOZX5PUvBnjw2qaEeV2o4JjyW4iu1Cw8/view",
+               body="Everyone says Fiverr is saturated and only pays $5. It isn't, if you set it up like a professional.\n\n"
+                    "Here's my Fiverr Starter Guide: how to build a gig that sells and how I get clients there, step by step:"),
+    "F2": dict(keys=["pricing", "price", "prising", "pricng", "prices"],
+               url="https://docs.google.com/document/d/1JZV5srUHqpAdg-s5tL6j8HbVu_7M_Ipal00_YrhmxE4/view",
+               body="Getting ghosted after you deliver the final file is the worst feeling. It doesn't have to happen.\n\n"
+                    "Here's my guide on how to price your work and get paid safely, with the exact messages to send:"),
 }
 PUBLIC = [
     "Hey @{u}, just sent it to your DMs 📩 check your message requests if you don't see it!",

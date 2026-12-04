@@ -69,7 +69,7 @@ def post_due(sched, state):
                 import subprocess
                 subprocess.run(["gh", "release", "download", "reels", "-p", item["file"], "-D", READY, "--clobber"], check=True)
             res = ig_api.post_trial(video, item["caption"],
-                                    graduation=item.get("graduation", "MANUAL"), log=log)
+                                    graduation=item.get("graduation", "MANUAL"), thumb_offset_ms=item.get("thumb_offset", 0), log=log)
             state[item["id"]] = {"status": "posted", "at": item["at"], "posted_at": now.isoformat(timespec="minutes"),
                                  "lever": item.get("lever"), "file": item["file"], **res, "insights": {}}
             log(f"posted {item['id']} -> {res.get('permalink')}")
