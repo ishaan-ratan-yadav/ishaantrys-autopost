@@ -114,3 +114,17 @@ RuntimeError: container 17986424760132232 ended as ERROR
 2026-12-04 18:35 insights R4A @48h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
 2026-12-04 18:35 insights R3A @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
 2026-12-04 21:11 insights R1A @72h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-04 21:31 posting R3B R3B_invoice_question.mp4
+2026-12-04 21:34 ERROR R3B: tunnel did not start
+st_trial(video, item["caption"],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_api.py", line 167, in post_trial
+    pf = PublicFile(video); url = pf.__enter__(); break
+                                  ^^^^^^^^^^^^^^
+  File "/home/runner/work/ishaantrys-autopost/ishaantrys-autopost/tools/ig_api.py", line 126, in __enter__
+    self.__exit__(None, None, None); raise RuntimeError("tunnel did not start")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: tunnel did not start
+
+2026-12-04 21:35 insights R5B @48h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-04 21:35 insights R4B @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
