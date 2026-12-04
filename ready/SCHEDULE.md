@@ -116,3 +116,8 @@ Captions are in schedule.json (written by ready/add_fbatch.py). Keywords match t
 **Check points:**
 - **Tue 8 Dec night:** if F5, F12 and F3 are all under ~500 plays at 24 h, drop to 1 a day at 9:30 pm.
 - **Any reel over ~5k plays or more than 2x the others:** share it to everyone from the app (graduate it), and make its LinkPlease automation first.
+
+**Custom covers (5 Dec):** every F3-F16 item has `"cover": "<id>_cover.jpg"`, built from the owner's 3 photos (work/v2/remo/src/Cover.tsx, `bash work/v2/specs/covers.sh`).
+- **Look per reel:** red portrait on the dark reels; studio chair or yellow selfie on the white reels. So the grid alternates red and light.
+- **Where they live:** release "reels"; the poster sends them as `cover_url`.
+- **Checked:** a dry run of F15 with its cover was FINISHED, not published.

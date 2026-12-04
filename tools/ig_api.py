@@ -6,6 +6,7 @@ video_url must be public: we expose ONE file through a short-lived Cloudflare qu
 
 Secrets live only in H:/claude/ishaantrys/.env (IG_TOKEN=...), written by Ishaan, never printed.
 """
+import contextlib
 import json, os, re, shutil, subprocess, sys, tempfile, threading, time
 import http.server, socketserver
 import requests
@@ -108,7 +109,7 @@ class PublicFile:
 
     def __enter__(self):
         self.dir = tempfile.mkdtemp(prefix="igpub_")
-        self.name = "reel_" + str(int(time.time())) + ".mp4"
+        self.name = "reel_" + str(int(time.time())) + (os.path.splitext(self.path)[1].lower() or ".mp4")
         shutil.copy(self.path, os.path.join(self.dir, self.name))
         handler = lambda *a, **k: _Quiet(*a, directory=self.dir, **k)
         self.httpd = socketserver.TCPServer(("127.0.0.1", 0), handler)
@@ -159,20 +160,28 @@ class _Opened:
 
 
 # ---------- publishing ----------
-def post_trial(video, caption, graduation="MANUAL", thumb_offset_ms=0, log=print, publish=True):
-    e = env(); token = refresh_if_needed(e)
-    uid = e.get("IG_USER_ID") or str(me(token)["user_id"])
+def _serve(path):
     for attempt in range(3):  # quick tunnels sometimes fail to start: retry
         try:
-            pf = PublicFile(video); url = pf.__enter__(); break
+            pf = PublicFile(path); return pf, pf.__enter__()
         except RuntimeError:
             if attempt == 2:
                 raise
             time.sleep(15)
-    with _Opened(pf, url) as url:
-        log(f"public url ready, creating container for {os.path.basename(video)}")
+
+
+def post_trial(video, caption, graduation="MANUAL", thumb_offset_ms=0, log=print, publish=True, cover=None):
+    """cover: optional path to a 1080x1920 JPEG used as the reel cover (cover_url); else the frame at thumb_offset_ms."""
+    e = env(); token = refresh_if_needed(e)
+    uid = e.get("IG_USER_ID") or str(me(token)["user_id"])
+    pf, url = _serve(video)
+    cpf, curl = _serve(cover) if cover and os.path.exists(cover) else (None, None)
+    with _Opened(pf, url) as url, (_Opened(cpf, curl) if cpf else contextlib.nullcontext()):
+        log(f"public url ready, creating container for {os.path.basename(video)}" + (f" + cover {os.path.basename(cover)}" if cpf else ""))
         body = {"media_type": "REELS", "video_url": url, "caption": caption, "thumb_offset": thumb_offset_ms,
                 "trial_params": {"graduation_strategy": graduation}}
+        if curl:
+            body["cover_url"] = curl
         c = call("POST", f"{uid}/media", token, json=body)
         cid = c["id"]
         status = "IN_PROGRESS"
@@ -219,6 +228,6 @@ if __name__ == "__main__":
         lim = call("GET", f"{d['user_id']}/content_publishing_limit", tok, params={"fields": "quota_usage,config"})
         print("publishing quota:", lim.get("data"))
     elif cmd == "dryrun":  # upload + process one video as a trial container, never publish
-        print(post_trial(sys.argv[2], "dry run", publish=False))
+        print(post_trial(sys.argv[2], "dry run", publish=False, cover=sys.argv[3] if len(sys.argv) > 3 else None))
     elif cmd == "insights":
         print(json.dumps(insights(sys.argv[2]), indent=1))

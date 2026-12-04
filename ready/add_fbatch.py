@@ -73,6 +73,6 @@ have = {x["id"] for x in d}
 for i, f, at, th, c in ITEMS:
     assert os.path.exists(os.path.join(os.path.dirname(p), f)), f
     if i in have: continue
-    d.append({"id": i, "file": f, "at": at, "lever": "v2-fbatch", "graduation": "MANUAL", "thumb_offset": th, "caption": c})
+    d.append({"id": i, "file": f, "at": at, "lever": "v2-fbatch", "graduation": "MANUAL", "thumb_offset": th, "cover": f"{i}_cover.jpg", "caption": c})
 json.dump(d, open(p, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 print(len(d), "items")

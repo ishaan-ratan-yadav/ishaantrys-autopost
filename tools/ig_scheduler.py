@@ -65,11 +65,14 @@ def post_due(sched, state):
         state[item["id"]] = {"status": "posting", "at": item["at"]}; save(STATE, state)
         try:
             video = os.path.join(READY, item["file"])
-            if not os.path.exists(video) and os.environ.get("GITHUB_ACTIONS"):  # cloud: videos live as release assets
-                import subprocess
-                subprocess.run(["gh", "release", "download", "reels", "-p", item["file"], "-D", READY, "--clobber"], check=True)
+            cover = os.path.join(READY, item["cover"]) if item.get("cover") else None
+            for need in [item["file"]] + ([item["cover"]] if cover else []):
+                if not os.path.exists(os.path.join(READY, need)) and os.environ.get("GITHUB_ACTIONS"):  # cloud: media live as release assets
+                    import subprocess
+                    subprocess.run(["gh", "release", "download", "reels", "-p", need, "-D", READY, "--clobber"], check=True)
             res = ig_api.post_trial(video, item["caption"],
-                                    graduation=item.get("graduation", "MANUAL"), thumb_offset_ms=item.get("thumb_offset", 0), log=log)
+                                    graduation=item.get("graduation", "MANUAL"), thumb_offset_ms=item.get("thumb_offset", 0), log=log,
+                                    cover=cover)
             state[item["id"]] = {"status": "posted", "at": item["at"], "posted_at": now.isoformat(timespec="minutes"),
                                  "lever": item.get("lever"), "file": item["file"], **res, "insights": {}}
             log(f"posted {item['id']} -> {res.get('permalink')}")
