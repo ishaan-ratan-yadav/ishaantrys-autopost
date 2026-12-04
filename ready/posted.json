@@ -331,6 +331,6 @@
   "status": "error",
   "at": "2026-12-04T21:30",
   "error": "tunnel did not start",
-  "tries": 1
+  "tries": 2
  }
 }
