@@ -71,3 +71,48 @@ Right questions poocho, client ko convince karo ki tum unki problem solve kar sa
 ```
 
 **Keyword CTAs:** people still comment "Portfolio", "Outreach" etc. on your old reels. If ManyChat isn't running, reply to each comment by hand within the first hour (that also helps reach), or tell me and I'll swap those endings for the "send this to a friend" line.
+
+---
+
+## Batch 2 v2 re-edits (scheduled 4 Dec 2026, trial reels, graduation MANUAL)
+| id | time (IST) | file (release "reels") | keyword | doc |
+|---|---|---|---|---|
+| F1 Fiverr ₹66,044 | Sat 5 Dec 9:30 pm | F1_fiverr66k_ig.mp4 (cover at 3.0 s = ₹66,044.40 card) | FIVERR | https://docs.google.com/document/d/14DlQrXD4e2yaOZX5PUvBnjw2qaEeV2o4JjyW4iu1Cw8/view |
+| F2 Never send the final file | Sun 6 Dec 1:00 pm | F2_payment_ig.mp4 (cover at 1.3 s = hook) | PRICING | https://docs.google.com/document/d/1JZV5srUHqpAdg-s5tL6j8HbVu_7M_Ipal00_YrhmxE4/view |
+Both passed the Instagram dry run (container FINISHED, not published) on 4 Dec 07:4x.
+After each goes live: COMMENT_RUNBOOK.md (create its LinkPlease automation tied to that reel, real keywords only, then sweep notifications).
+
+---
+
+## Batch 3: F3-F16 re-edits (scheduled 5 Dec 2026, trial reels, graduation MANUAL)
+
+**Cadence: 2 a day, 1:00 pm + 9:30 pm IST.** Batch 1 data (read 5 Dec ~10:45 IST):
+- Best plays were R2B at 1:05 pm (2,519) and R1A at 9:06 pm (2,502). R3C at 4:11 pm got 888.
+- The first version of each reel did well: R1A 45 likes / 40 comments, R2B 50/57, R1B 64/24, R4A 36/26.
+- From 3 Dec 6:30 pm, every 2nd and 3rd version of an already-posted reel got close to nothing (0-7 likes).
+
+So: no repeated content, only fresh reels, 2 a day in the two best slots. The covers come from 0.4 s (big hook word + face); F9 uses 0.25 s.
+
+| # | when (IST) | id | hook | keyword |
+|---|---|---|---|---|
+| 1 | Sun 6 Dec 9:30 pm | F5 | no reply to your cold emails? | EMAIL |
+| 2 | Mon 7 Dec 1:00 pm | F12 | no one takes you seriously? | PROFILE PICTURE |
+| 3 | Mon 7 Dec 9:30 pm | F3 | when should you raise prices? | PRICING |
+| 4 | Tue 8 Dec 1:00 pm | F8 | take 1000s of projects at once | SUBCONTRACTING |
+| 5 | Tue 8 Dec 9:30 pm | F11 | your outreach gets zero replies? | (save) |
+| 6 | Wed 9 Dec 1:00 pm | F4 | unique ways to find clients on insta | (save/share) |
+| 7 | Wed 9 Dec 9:30 pm | F13 | zero clients? still build a portfolio | BEST PORTFOLIO |
+| 8 | Thu 10 Dec 1:00 pm | F6 | losing clients with cheap rates? | (save) |
+| 9 | Thu 10 Dec 9:30 pm | F9 | clients asking for unlimited revisions? | CONTRACT |
+| 10 | Fri 11 Dec 1:00 pm | F10 | is anyone hiring for your role? | (save) |
+| 11 | Fri 11 Dec 9:30 pm | F7 | reach your favourite creators | EMAIL |
+| 12 | Sat 12 Dec 1:00 pm | F16 | freelancer mistake no. 1: not enough leads | LEADS |
+| 13 | Sat 12 Dec 9:30 pm | F15 | studio voice without a mic | ADOBE PODCAST |
+| 14 | Sun 13 Dec 1:00 pm | F14 | transform your freelancing | (save) |
+
+The order puts the strongest topics first: F5 and F12 came from the 13.8k and 11.7k 2024 reels.
+Captions are in schedule.json (written by ready/add_fbatch.py). Keywords match the spoken CTA; reels with no spoken keyword get a save/share line.
+
+**Check points:**
+- **Tue 8 Dec night:** if F5, F12 and F3 are all under ~500 plays at 24 h, drop to 1 a day at 9:30 pm.
+- **Any reel over ~5k plays or more than 2x the others:** share it to everyone from the app (graduate it), and make its LinkPlease automation first.
