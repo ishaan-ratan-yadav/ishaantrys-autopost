@@ -237,6 +237,18 @@
     "ig_reels_avg_watch_time": null,
     "ig_reels_video_view_total_time": null,
     "reels_skip_rate": null
+   },
+   "72": {
+    "views": null,
+    "reach": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null,
+    "ig_reels_video_view_total_time": null,
+    "reels_skip_rate": null
    }
   }
  },
@@ -332,6 +344,18 @@
   "timestamp": "2026-12-03T16:02:40+0000",
   "insights": {
    "24": {
+    "views": null,
+    "reach": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null,
+    "ig_reels_video_view_total_time": null,
+    "reels_skip_rate": null
+   },
+   "48": {
     "views": null,
     "reach": null,
     "likes": null,
@@ -480,6 +504,20 @@
   "media_product_type": "REELS",
   "permalink": "https://www.instagram.com/reel/DgkVtyQqyi6/",
   "timestamp": "2026-12-05T13:02:14+0000",
+  "insights": {}
+ },
+ "F1": {
+  "status": "posted",
+  "at": "2026-12-05T21:30",
+  "posted_at": "2026-12-05T21:33",
+  "lever": "v2-proof",
+  "file": "F1_fiverr66k_ig.mp4",
+  "media_id": "17947512261144734",
+  "container_id": "17986680759132232",
+  "id": "17947512261144734",
+  "media_product_type": "REELS",
+  "permalink": "https://www.instagram.com/reel/Dgkq0RUtIi4/",
+  "timestamp": "2026-12-05T16:06:57+0000",
   "insights": {}
  }
 }
