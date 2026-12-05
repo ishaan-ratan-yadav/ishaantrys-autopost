@@ -157,3 +157,6 @@ RuntimeError: tunnel did not start
 2026-12-05 18:31 posting R2C R2C_drive-portfolio_contrarian_v2.mp4
 2026-12-05 18:31 public url ready, creating container for R2C_drive-portfolio_contrarian_v2.mp4
 2026-12-05 18:32 posted R2C -> https://www.instagram.com/reel/DgkVtyQqyi6/
+2026-12-05 18:37 insights R4A @72h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-05 18:37 insights R3A @48h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-05 18:37 insights R2A @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
