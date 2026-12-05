@@ -348,7 +348,20 @@
   "media_product_type": "REELS",
   "permalink": "https://www.instagram.com/reel/Dghf2SapFQ4/",
   "timestamp": "2026-12-04T10:33:01+0000",
-  "insights": {}
+  "insights": {
+   "24": {
+    "views": null,
+    "reach": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null,
+    "ig_reels_video_view_total_time": null,
+    "reels_skip_rate": null
+   }
+  }
  },
  "R2A": {
   "status": "posted",
@@ -390,6 +403,20 @@
   "media_product_type": "REELS",
   "permalink": "https://www.instagram.com/reel/DgjwWFlB_yV/",
   "timestamp": "2026-12-05T07:35:44+0000",
+  "insights": {}
+ },
+ "R5A": {
+  "status": "posted",
+  "at": "2026-12-05T16:00",
+  "posted_at": "2026-12-05T16:02",
+  "lever": "scenario",
+  "file": "R5A_sales_scenario.mp4",
+  "media_id": "18148048357591871",
+  "container_id": "17986649604132232",
+  "id": "18148048357591871",
+  "media_product_type": "REELS",
+  "permalink": "https://www.instagram.com/reel/DgkE7JrsW_k/",
+  "timestamp": "2026-12-05T10:35:32+0000",
   "insights": {}
  }
 }
