@@ -1,5 +1,5 @@
 # Trial Reels report (auto-generated)
-Updated 05 Dec 2026 16:10
+Updated 05 Dec 2026 16:15
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Updated 05 Dec 2026 16:10
 | R2B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgcB_2KKvIQ/ |
 | R3A | scenario | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgfMfRSS5zt/ |
 | R3B | question | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgiHgSIqu9j/ |
-| R3C | contrarian | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgcXSHQpcDt/ |
+| R3C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgcXSHQpcDt/ |
 | R4A | scenario | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgcn3kLhAZD/ |
 | R4B | question | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgfgwF9SvTK/ |
 | R4C | contrarian | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgjwWFlB_yV/ |

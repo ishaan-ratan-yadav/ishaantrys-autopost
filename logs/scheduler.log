@@ -153,3 +153,4 @@ RuntimeError: tunnel did not start
 2026-12-05 16:04 public url ready, creating container for R5A_sales_scenario.mp4
 2026-12-05 16:05 posted R5A -> https://www.instagram.com/reel/DgkE7JrsW_k/
 2026-12-05 16:05 insights R1C @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-05 16:15 insights R3C @72h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
