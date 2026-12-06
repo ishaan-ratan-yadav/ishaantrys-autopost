@@ -1,5 +1,5 @@
 # Trial Reels report (auto-generated)
-Updated 06 Dec 2026 15:57
+Updated 06 Dec 2026 16:02
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -7,7 +7,7 @@ Updated 06 Dec 2026 15:57
 | F2 | v2-never | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgmVNenyab-/ |
 | R1A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgaUHDuANiZ/ |
 | R1B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgemlUhIk8j/ |
-| R1C | contrarian | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dghf2SapFQ4/ |
+| R1C | contrarian | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dghf2SapFQ4/ |
 | R2A | scenario | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DghxNm3g77F/ |
 | R2B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgcB_2KKvIQ/ |
 | R2C | contrarian | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgkVtyQqyi6/ |
@@ -17,10 +17,11 @@ Updated 06 Dec 2026 15:57
 | R4A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgcn3kLhAZD/ |
 | R4B | question | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgfgwF9SvTK/ |
 | R4C | contrarian | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgjwWFlB_yV/ |
-| R5A | scenario | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgkE7JrsW_k/ |
+| R5A | scenario | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgkE7JrsW_k/ |
 | R5B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgc8AAMuBOP/ |
 | R5C | contrarian | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DghLfZohfe2/ |
 
 *follows per reel aren't in the API: read them in the app (Insights on each trial).
 
 ## Winners (need all 3 versions at 48 h+)
+- **R1: R1A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
