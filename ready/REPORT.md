@@ -1,9 +1,9 @@
 # Trial Reels report (auto-generated)
-Updated 06 Dec 2026 21:32
+Updated 06 Dec 2026 21:37
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
-| F1 | v2-proof | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dgkq0RUtIi4/ |
+| F1 | v2-proof | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgkq0RUtIi4/ |
 | F2 | v2-never | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgmVNenyab-/ |
 | F5 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgnPC6xhML3/ |
 | R1A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgaUHDuANiZ/ |

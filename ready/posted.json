@@ -642,7 +642,20 @@
   "media_product_type": "REELS",
   "permalink": "https://www.instagram.com/reel/Dgkq0RUtIi4/",
   "timestamp": "2026-12-05T16:06:57+0000",
-  "insights": {}
+  "insights": {
+   "24": {
+    "views": null,
+    "reach": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null,
+    "ig_reels_video_view_total_time": null,
+    "reels_skip_rate": null
+   }
+  }
  },
  "F2": {
   "status": "posted",

@@ -181,3 +181,4 @@ RuntimeError: tunnel did not start
 2026-12-06 21:31 public url ready, creating container for F5_noreply_ig.mp4 + cover F5_cover.jpg
 2026-12-06 21:32 posted F5 -> https://www.instagram.com/reel/DgnPC6xhML3/
 2026-12-06 21:32 insights R4B @72h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-06 21:37 insights F1 @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
