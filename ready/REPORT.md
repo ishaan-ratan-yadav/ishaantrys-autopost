@@ -1,10 +1,11 @@
 # Trial Reels report (auto-generated)
-Updated 07 Dec 2026 12:58
+Updated 07 Dec 2026 13:04
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
 | F1 | v2-proof | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgkq0RUtIi4/ |
-| F2 | v2-never | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgmVNenyab-/ |
+| F12 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dgo5w84xIjO/ |
+| F2 | v2-never | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgmVNenyab-/ |
 | F5 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgnPC6xhML3/ |
 | R1A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgaUHDuANiZ/ |
 | R1B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgemlUhIk8j/ |
@@ -17,13 +18,14 @@ Updated 07 Dec 2026 12:58
 | R3C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgcXSHQpcDt/ |
 | R4A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgcn3kLhAZD/ |
 | R4B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgfgwF9SvTK/ |
-| R4C | contrarian | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgjwWFlB_yV/ |
+| R4C | contrarian | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgjwWFlB_yV/ |
 | R5A | scenario | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgkE7JrsW_k/ |
 | R5B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgc8AAMuBOP/ |
-| R5C | contrarian | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DghLfZohfe2/ |
+| R5C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DghLfZohfe2/ |
 
 *follows per reel aren't in the API: read them in the app (Insights on each trial).
 
 ## Winners (need all 3 versions at 48 h+)
 - **R1: R1A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
 - **R3: R3A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
+- **R4: R4A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
