@@ -198,3 +198,4 @@ RuntimeError: tunnel did not start
 2026-12-07 21:38 posted F3 -> https://www.instagram.com/reel/Dgp0lg7A9V8/
 2026-12-07 21:38 insights F1 @48h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
 2026-12-07 21:38 insights F5 @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-07 21:48 insights R3B @72h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
