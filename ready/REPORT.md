@@ -1,5 +1,5 @@
 # Trial Reels report (auto-generated)
-Updated 07 Dec 2026 16:00
+Updated 07 Dec 2026 16:05
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Updated 07 Dec 2026 16:00
 | F5 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgnPC6xhML3/ |
 | R1A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgaUHDuANiZ/ |
 | R1B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgemlUhIk8j/ |
-| R1C | contrarian | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dghf2SapFQ4/ |
+| R1C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dghf2SapFQ4/ |
 | R2A | scenario | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DghxNm3g77F/ |
 | R2B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgcB_2KKvIQ/ |
 | R2C | contrarian | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgkVtyQqyi6/ |
@@ -19,7 +19,7 @@ Updated 07 Dec 2026 16:00
 | R4A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgcn3kLhAZD/ |
 | R4B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgfgwF9SvTK/ |
 | R4C | contrarian | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgjwWFlB_yV/ |
-| R5A | scenario | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgkE7JrsW_k/ |
+| R5A | scenario | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgkE7JrsW_k/ |
 | R5B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgc8AAMuBOP/ |
 | R5C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DghLfZohfe2/ |
 
@@ -29,3 +29,4 @@ Updated 07 Dec 2026 16:00
 - **R1: R1A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
 - **R3: R3A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
 - **R4: R4A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
+- **R5: R5A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).

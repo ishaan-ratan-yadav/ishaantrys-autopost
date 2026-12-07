@@ -492,6 +492,18 @@
     "ig_reels_avg_watch_time": null,
     "ig_reels_video_view_total_time": null,
     "reels_skip_rate": null
+   },
+   "72": {
+    "views": null,
+    "reach": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null,
+    "ig_reels_video_view_total_time": null,
+    "reels_skip_rate": null
    }
   }
  },
@@ -626,6 +638,18 @@
   "timestamp": "2026-12-05T10:35:32+0000",
   "insights": {
    "24": {
+    "views": null,
+    "reach": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "saved": null,
+    "total_interactions": null,
+    "ig_reels_avg_watch_time": null,
+    "ig_reels_video_view_total_time": null,
+    "reels_skip_rate": null
+   },
+   "48": {
     "views": null,
     "reach": null,
     "likes": null,
