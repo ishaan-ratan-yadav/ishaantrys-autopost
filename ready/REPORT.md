@@ -1,13 +1,14 @@
 # Trial Reels report (auto-generated)
-Updated 08 Dec 2026 21:25
+Updated 08 Dec 2026 21:36
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
-| F1 | v2-proof | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgkq0RUtIi4/ |
+| F1 | v2-proof | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgkq0RUtIi4/ |
+| F11 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgsZC-9xNMY/ |
 | F12 | v2-fbatch | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgo5w84xIjO/ |
 | F2 | v2-never | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgmVNenyab-/ |
-| F3 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dgp0lg7A9V8/ |
-| F5 | v2-fbatch | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgnPC6xhML3/ |
+| F3 | v2-fbatch | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgp0lg7A9V8/ |
+| F5 | v2-fbatch | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgnPC6xhML3/ |
 | F8 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dgre4IThSOj/ |
 | R1A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgaUHDuANiZ/ |
 | R1B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgemlUhIk8j/ |
