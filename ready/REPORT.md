@@ -1,13 +1,14 @@
 # Trial Reels report (auto-generated)
-Updated 08 Dec 2026 12:59
+Updated 08 Dec 2026 13:07
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
 | F1 | v2-proof | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgkq0RUtIi4/ |
-| F12 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dgo5w84xIjO/ |
-| F2 | v2-never | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgmVNenyab-/ |
+| F12 | v2-fbatch | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgo5w84xIjO/ |
+| F2 | v2-never | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgmVNenyab-/ |
 | F3 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dgp0lg7A9V8/ |
 | F5 | v2-fbatch | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgnPC6xhML3/ |
+| F8 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dgre4IThSOj/ |
 | R1A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgaUHDuANiZ/ |
 | R1B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgemlUhIk8j/ |
 | R1C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dghf2SapFQ4/ |
@@ -19,7 +20,7 @@ Updated 08 Dec 2026 12:59
 | R3C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgcXSHQpcDt/ |
 | R4A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgcn3kLhAZD/ |
 | R4B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgfgwF9SvTK/ |
-| R4C | contrarian | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgjwWFlB_yV/ |
+| R4C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgjwWFlB_yV/ |
 | R5A | scenario | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgkE7JrsW_k/ |
 | R5B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgc8AAMuBOP/ |
 | R5C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DghLfZohfe2/ |
