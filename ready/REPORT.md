@@ -1,17 +1,18 @@
 # Trial Reels report (auto-generated)
-Updated 10 Dec 2026 12:58
+Updated 10 Dec 2026 13:06
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
 | F1 | v2-proof | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgkq0RUtIi4/ |
 | F11 | v2-fbatch | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgsZC-9xNMY/ |
-| F12 | v2-fbatch | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgo5w84xIjO/ |
+| F12 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgo5w84xIjO/ |
 | F13 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dgu-DMZNmT4/ |
 | F2 | v2-never | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgmVNenyab-/ |
 | F3 | v2-fbatch | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgp0lg7A9V8/ |
-| F4 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DguDZd6hXu7/ |
+| F4 | v2-fbatch | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/DguDZd6hXu7/ |
 | F5 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgnPC6xhML3/ |
-| F8 | v2-fbatch | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgre4IThSOj/ |
+| F6 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgwoVemuQJK/ |
+| F8 | v2-fbatch | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgre4IThSOj/ |
 | R1A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgaUHDuANiZ/ |
 | R1B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgemlUhIk8j/ |
 | R1C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dghf2SapFQ4/ |
