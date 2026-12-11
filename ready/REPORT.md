@@ -1,20 +1,21 @@
 # Trial Reels report (auto-generated)
-Updated 11 Dec 2026 21:28
+Updated 11 Dec 2026 21:36
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
 | F1 | v2-proof | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgkq0RUtIi4/ |
 | F10 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgzNBvVJ29H/ |
-| F11 | v2-fbatch | posted @48h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgsZC-9xNMY/ |
+| F11 | v2-fbatch | posted @72h | 1934 | 1562 | 62.1 | 7.6 | 25 | 84 | | https://www.instagram.com/reel/DgsZC-9xNMY/ |
 | F12 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgo5w84xIjO/ |
-| F13 | v2-fbatch | posted @24h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgu-DMZNmT4/ |
+| F13 | v2-fbatch | posted @48h | 2350 | 1972 | 65.7 | 7.3 | 33 | 40 | | https://www.instagram.com/reel/Dgu-DMZNmT4/ |
 | F2 | v2-never | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgmVNenyab-/ |
 | F3 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgp0lg7A9V8/ |
 | F4 | v2-fbatch | posted @48h | 1095 | 952 | 59.6 | 11.6 | 13 | 45 | | https://www.instagram.com/reel/DguDZd6hXu7/ |
 | F5 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgnPC6xhML3/ |
 | F6 | v2-fbatch | posted @24h | 299 | 251 | 71.2 | 4.8 | 1 | 0 | | https://www.instagram.com/reel/DgwoVemuQJK/ |
+| F7 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dg0HkWLAGMN/ |
 | F8 | v2-fbatch | posted @72h | 345 | 279 | 73.4 | 5.8 | 7 | 7 | | https://www.instagram.com/reel/Dgre4IThSOj/ |
-| F9 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/DgxjTfqqKq6/ |
+| F9 | v2-fbatch | posted @24h | 716 | 607 | 68.2 | 5.2 | 8 | 10 | | https://www.instagram.com/reel/DgxjTfqqKq6/ |
 | R1A | scenario | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgaUHDuANiZ/ |
 | R1B | question | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgemlUhIk8j/ |
 | R1C | contrarian | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dghf2SapFQ4/ |
@@ -34,7 +35,7 @@ Updated 11 Dec 2026 21:28
 *follows per reel aren't in the API: read them in the app (Insights on each trial).
 
 ## Winners (need all 3 versions at 48 h+)
-- **F1: F1 (v2-proof)** wins → share it to everyone in the app (Trial reel → Share to everyone).
+- **F1: F11 (v2-fbatch)** wins → share it to everyone in the app (Trial reel → Share to everyone).
 - **R1: R1A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
 - **R2: R2A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
 - **R3: R3A (scenario)** wins → share it to everyone in the app (Trial reel → Share to everyone).
