@@ -237,3 +237,9 @@ RuntimeError: tunnel did not start
 2026-12-10 21:41 insights F3 @72h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
 2026-12-10 21:41 insights F11 @48h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
 2026-12-10 21:41 insights F13 @24h: {'views': None, 'reach': None, 'likes': None, 'comments': None, 'shares': None, 'saved': None, 'total_interactions': None, 'ig_reels_avg_watch_time': None, 'ig_reels_video_view_total_time': None, 'reels_skip_rate': None}
+2026-12-11 13:02 posting F10 F10_linkedinsearch_ig.mp4
+2026-12-11 13:03 public url ready, creating container for F10_linkedinsearch_ig.mp4 + cover F10_cover.jpg
+2026-12-11 13:05 posted F10 -> https://www.instagram.com/reel/DgzNBvVJ29H/
+2026-12-11 13:05 insights F8 @72h: {'views': 345, 'reach': 279, 'likes': 7, 'comments': 0, 'shares': 7, 'saved': 7, 'total_interactions': 21, 'ig_reels_avg_watch_time': 5763, 'ig_reels_video_view_total_time': 1798160, 'reels_skip_rate': 73.4}
+2026-12-11 13:05 insights F4 @48h: {'views': 1095, 'reach': 952, 'likes': 27, 'comments': 0, 'shares': 13, 'saved': 45, 'total_interactions': 85, 'ig_reels_avg_watch_time': 11595, 'ig_reels_video_view_total_time': 11398578, 'reels_skip_rate': 59.6}
+2026-12-11 13:05 insights F6 @24h: {'views': 299, 'reach': 251, 'likes': 3, 'comments': 0, 'shares': 1, 'saved': 0, 'total_interactions': 5, 'ig_reels_avg_watch_time': 4769, 'ig_reels_video_view_total_time': 1240072, 'reels_skip_rate': 71.2}
