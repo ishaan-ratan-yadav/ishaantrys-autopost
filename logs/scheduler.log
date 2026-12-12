@@ -255,3 +255,9 @@ RuntimeError: tunnel did not start
 2026-12-12 13:06 insights F4 @72h: {'views': 1098, 'reach': 957, 'likes': 27, 'comments': 0, 'shares': 13, 'saved': 45, 'total_interactions': 85, 'ig_reels_avg_watch_time': 11591, 'ig_reels_video_view_total_time': 11429387, 'reels_skip_rate': 59.6}
 2026-12-12 13:06 insights F6 @48h: {'views': 301, 'reach': 251, 'likes': 3, 'comments': 0, 'shares': 1, 'saved': 0, 'total_interactions': 5, 'ig_reels_avg_watch_time': 4809, 'ig_reels_video_view_total_time': 1260121, 'reels_skip_rate': 71}
 2026-12-12 13:06 insights F10 @24h: {'views': 703, 'reach': 591, 'likes': 6, 'comments': 0, 'shares': 7, 'saved': 6, 'total_interactions': 19, 'ig_reels_avg_watch_time': 4230, 'ig_reels_video_view_total_time': 2762839, 'reels_skip_rate': 68.6}
+2026-12-12 21:33 posting F15 F15_adobepodcast_ig.mp4
+2026-12-12 21:34 public url ready, creating container for F15_adobepodcast_ig.mp4 + cover F15_cover.jpg
+2026-12-12 21:35 posted F15 -> https://www.instagram.com/reel/Dg2sOx-hw6i/
+2026-12-12 21:35 insights F13 @72h: {'views': 2356, 'reach': 1982, 'likes': 48, 'comments': 17, 'shares': 33, 'saved': 40, 'total_interactions': 140, 'ig_reels_avg_watch_time': 7284, 'ig_reels_video_view_total_time': 15399568, 'reels_skip_rate': 65.8}
+2026-12-12 21:35 insights F9 @48h: {'views': 744, 'reach': 630, 'likes': 16, 'comments': 9, 'shares': 8, 'saved': 10, 'total_interactions': 43, 'ig_reels_avg_watch_time': 5325, 'ig_reels_video_view_total_time': 3567904, 'reels_skip_rate': 67.9}
+2026-12-12 21:35 insights F7 @24h: {'views': 615, 'reach': 535, 'likes': 10, 'comments': 4, 'shares': 5, 'saved': 11, 'total_interactions': 31, 'ig_reels_avg_watch_time': 4433, 'ig_reels_video_view_total_time': 2473783, 'reels_skip_rate': 70}
