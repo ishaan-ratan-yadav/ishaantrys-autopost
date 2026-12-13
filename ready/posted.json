@@ -1308,6 +1308,18 @@
     "ig_reels_avg_watch_time": 5325,
     "ig_reels_video_view_total_time": 3567904,
     "reels_skip_rate": 67.9
+   },
+   "72": {
+    "views": 746,
+    "reach": 631,
+    "likes": 16,
+    "comments": 9,
+    "shares": 8,
+    "saved": 10,
+    "total_interactions": 43,
+    "ig_reels_avg_watch_time": 5349,
+    "ig_reels_video_view_total_time": 3594753,
+    "reels_skip_rate": 67.8
    }
   }
  },
