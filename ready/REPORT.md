@@ -1,20 +1,21 @@
 # Trial Reels report (auto-generated)
-Updated 13 Dec 2026 12:55
+Updated 13 Dec 2026 13:05
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
 | F1 | v2-proof | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgkq0RUtIi4/ |
-| F10 | v2-fbatch | posted @24h | 703 | 591 | 68.6 | 4.2 | 7 | 6 | | https://www.instagram.com/reel/DgzNBvVJ29H/ |
+| F10 | v2-fbatch | posted @48h | 714 | 606 | 69.9 | 4.2 | 7 | 6 | | https://www.instagram.com/reel/DgzNBvVJ29H/ |
 | F11 | v2-fbatch | posted @72h | 1934 | 1562 | 62.1 | 7.6 | 25 | 84 | | https://www.instagram.com/reel/DgsZC-9xNMY/ |
 | F12 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgo5w84xIjO/ |
 | F13 | v2-fbatch | posted @72h | 2356 | 1982 | 65.8 | 7.3 | 33 | 40 | | https://www.instagram.com/reel/Dgu-DMZNmT4/ |
+| F14 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dg4WpCzRPwf/ |
 | F15 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dg2sOx-hw6i/ |
-| F16 | v2-fbatch | posted |  |  |  |  |  |  | | https://www.instagram.com/reel/Dg1x7jxvFpZ/ |
+| F16 | v2-fbatch | posted @24h | 1008 | 826 | 61.6 | 5.4 | 7 | 16 | | https://www.instagram.com/reel/Dg1x7jxvFpZ/ |
 | F2 | v2-never | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgmVNenyab-/ |
 | F3 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgp0lg7A9V8/ |
 | F4 | v2-fbatch | posted @72h | 1098 | 957 | 59.6 | 11.6 | 13 | 45 | | https://www.instagram.com/reel/DguDZd6hXu7/ |
 | F5 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgnPC6xhML3/ |
-| F6 | v2-fbatch | posted @48h | 301 | 251 | 71 | 4.8 | 1 | 0 | | https://www.instagram.com/reel/DgwoVemuQJK/ |
+| F6 | v2-fbatch | posted @72h | 301 | 251 | 71 | 4.8 | 1 | 0 | | https://www.instagram.com/reel/DgwoVemuQJK/ |
 | F7 | v2-fbatch | posted @24h | 615 | 535 | 70 | 4.4 | 5 | 11 | | https://www.instagram.com/reel/Dg0HkWLAGMN/ |
 | F8 | v2-fbatch | posted @72h | 345 | 279 | 73.4 | 5.8 | 7 | 7 | | https://www.instagram.com/reel/Dgre4IThSOj/ |
 | F9 | v2-fbatch | posted @48h | 744 | 630 | 67.9 | 5.3 | 8 | 10 | | https://www.instagram.com/reel/DgxjTfqqKq6/ |
