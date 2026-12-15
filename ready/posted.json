@@ -1461,6 +1461,18 @@
     "ig_reels_avg_watch_time": 5500,
     "ig_reels_video_view_total_time": 5258446,
     "reels_skip_rate": 61.5
+   },
+   "72": {
+    "views": 1086,
+    "reach": 890,
+    "likes": 14,
+    "comments": 12,
+    "shares": 8,
+    "saved": 18,
+    "total_interactions": 54,
+    "ig_reels_avg_watch_time": 5511,
+    "ig_reels_video_view_total_time": 5296998,
+    "reels_skip_rate": 61.5
    }
   }
  },
@@ -1527,6 +1539,18 @@
     "ig_reels_avg_watch_time": 19718,
     "ig_reels_video_view_total_time": 12008814,
     "reels_skip_rate": 59
+   },
+   "48": {
+    "views": 1101,
+    "reach": 942,
+    "likes": 17,
+    "comments": 1,
+    "shares": 12,
+    "saved": 19,
+    "total_interactions": 49,
+    "ig_reels_avg_watch_time": 14051,
+    "ig_reels_video_view_total_time": 13911272,
+    "reels_skip_rate": 62.6
    }
   }
  }
