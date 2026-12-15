@@ -1,5 +1,5 @@
 # Trial Reels report (auto-generated)
-Updated 15 Dec 2026 21:32
+Updated 15 Dec 2026 21:37
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Updated 15 Dec 2026 21:32
 | F12 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgo5w84xIjO/ |
 | F13 | v2-fbatch | posted @72h | 2356 | 1982 | 65.8 | 7.3 | 33 | 40 | | https://www.instagram.com/reel/Dgu-DMZNmT4/ |
 | F14 | v2-fbatch | posted @48h | 1101 | 942 | 62.6 | 14.1 | 12 | 19 | | https://www.instagram.com/reel/Dg4WpCzRPwf/ |
-| F15 | v2-fbatch | posted @48h | 172 | 156 | 75.3 | 2.7 | 0 | 3 | | https://www.instagram.com/reel/Dg2sOx-hw6i/ |
+| F15 | v2-fbatch | posted @72h | 172 | 156 | 75.3 | 2.7 | 0 | 3 | | https://www.instagram.com/reel/Dg2sOx-hw6i/ |
 | F16 | v2-fbatch | posted @72h | 1086 | 890 | 61.5 | 5.5 | 8 | 18 | | https://www.instagram.com/reel/Dg1x7jxvFpZ/ |
 | F2 | v2-never | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/DgmVNenyab-/ |
 | F3 | v2-fbatch | posted @72h | None | None | None |  | None | None | | https://www.instagram.com/reel/Dgp0lg7A9V8/ |
