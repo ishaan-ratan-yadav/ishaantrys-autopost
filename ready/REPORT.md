@@ -1,5 +1,5 @@
 # Trial Reels report (auto-generated)
-Updated 19 Dec 2026 11:30
+Updated 19 Dec 2026 11:35
 
 | id | lever | status | views | reach | skip % | avg watch s | shares | saves | follows* | link |
 |---|---|---|---|---|---|---|---|---|---|---|
